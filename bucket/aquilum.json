@@ -1,5 +1,5 @@
 {
-    "version": "0.3.28",
+    "version": "0.3.29",
     "description": "Fast local-first Markdown knowledge base with live preview, search, graph, Dataview, book reader and MCP server",
     "homepage": "https://github.com/Freaction/Aquilum",
     "license": "AGPL-3.0-only",
@@ -20,8 +20,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Freaction/Aquilum/releases/download/v0.3.28/Aquilum_0.3.28_x64-setup.exe#/dl.7z",
-            "hash": "5a4abd6b396037a69746a05efafd8dc28035ac8fb44dc9212fa18f4a07158733"
+            "url": "https://github.com/Freaction/Aquilum/releases/download/v0.3.29/Aquilum_0.3.29_x64-setup.exe#/dl.7z",
+            "hash": "a0425e4f42338e5a5a09f847fca3125070599c09b26d9020cd28b22c61110358"
         }
     },
     "post_install": [
