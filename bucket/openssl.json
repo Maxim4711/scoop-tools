@@ -1,21 +1,21 @@
 {
-    "version": "3.5.9",
+    "version": "3.5.10",
     "description": "TLS/SSL toolkit. Pinned to the 3.5 LTS series - only 3.5.x security/patch releases are ever picked up.",
     "homepage": "https://slproweb.com/products/Win32OpenSSL.html",
     "license": "Apache-2.0",
     "notes": "Pinned to the OpenSSL 3.5 LTS series (supported until 2030-04-08): updates follow 3.5.x only, never 3.6.x or 4.x.",
     "architecture": {
         "64bit": {
-            "url": "https://slproweb.com/download/Win64OpenSSL-3_5_9.exe",
-            "hash": "5fe338c81d62515df7292f16542a0eef2a29db3efc023cd5a8c08ec3c97027ae"
+            "url": "https://slproweb.com/download/Win64OpenSSL-3_5_10.exe",
+            "hash": "82b2733923963de7082a91d81500f9554b9eb892d80a31a2d7e5cb82ba5dbbdc"
         },
         "32bit": {
-            "url": "https://slproweb.com/download/Win32OpenSSL-3_5_9.exe",
-            "hash": "bd4cd3d5b6a8b7545582778c3b8742741780edc8c9bd1c57004e95958c215e74"
+            "url": "https://slproweb.com/download/Win32OpenSSL-3_5_10.exe",
+            "hash": "c4bcaa789d70fd961fb03720d66476f846c5eec48a7262495314c237961423b7"
         },
         "arm64": {
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-3_5_9.exe",
-            "hash": "9c22cbd16c9f3238e4a0a7cad93c4d4e796f2f778193ef462f7ef70a4b52d31d"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-3_5_10.exe",
+            "hash": "3ee69b727920a093bb77bb5d4159bd15c8107244e7bf1c29c46d16b4ead2cb6d"
         }
     },
     "innosetup": true,
